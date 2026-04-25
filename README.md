@@ -1,11 +1,11 @@
 # Amazon-Product-Review-Sentiment-Analysis-
 # 🛒 Amazon Sentiment Analysis App
 
-> 🚀 End-to-End Machine Learning Project | NLP + Deployment
+>  End-to-End Machine Learning Project | NLP + Deployment
 
 ---
 
-## 📌 Overview
+##  Overview
 
 This project is a complete **Sentiment Analysis System** that predicts customer sentiment from Amazon product reviews using NLP and Machine Learning.
 
@@ -19,7 +19,7 @@ The model is deployed as an interactive web application using Streamlit.
 
 ---
 
-## 🎯 Business Use Case
+##  Business Use Case
 
 Understanding customer feedback at scale helps businesses:
 
@@ -41,7 +41,7 @@ Understanding customer feedback at scale helps businesses:
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 * **Language:** Python
 * **Libraries:**
@@ -70,18 +70,18 @@ Understanding customer feedback at scale helps businesses:
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 🔍 Real-time sentiment prediction
-* 🔄 Model selection (Logistic / XGBoost / Best)
-* 📊 Confidence score
-* ☁️ Word Cloud visualization
-* 📈 Feature importance graph
-* 🎨 Interactive UI
+*  Real-time sentiment prediction
+*  Model selection (Logistic / XGBoost / Best)
+*  Confidence score
+*  Word Cloud visualization
+*  Feature importance graph
+*  Interactive UI
 
 ---
 
-## 🖥️ Run Locally
+##  Run Locally
 
 ```bash
 git clone https://github.com/your-username/amazon-sentiment-app.git
@@ -92,7 +92,7 @@ python -m streamlit run app.py
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 This app can be deployed using Streamlit Cloud:
 
@@ -141,7 +141,7 @@ amazon-sentiment-app/
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you like this project, give it a ⭐ on GitHub!
 
