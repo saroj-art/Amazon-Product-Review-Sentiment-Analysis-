@@ -145,7 +145,7 @@ amazon-sentiment-app/
 
 If you like this project, give it a ⭐ on GitHub!
 
-##   You can now view your Streamlit app in your browser.
+##   You can now view my Streamlit app in your browser.
 
   Local URL: http://localhost:8504
   
